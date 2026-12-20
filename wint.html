@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELVORA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="website icon" sizes="170x170" type="png" href="img/v.png">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            padding: 0px;
+            margin: 0px;
+        }
+
+        .header-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 30px;
+        }
+
+        .logo {
+            display: flex;
+            justify-content: center;
+            flex: 1;
+        }
+
+        .logo img {
+            width: 180px;
+            height: auto;
+        }
+
+        .header-bar i {
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+
+        a {
+            text-decoration: none;
+            color: black;
+            font-size: 19px;
+            margin: 7px;
+
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            margin-top: -45px;
+        }
+
+        .meore {
+            margin: 0;
+            padding: 0%;
+        }
+
+        .meore>img {
+            object-fit: cover;
+        }
+
+        #coat-catalog {
+            text-align: center;
+            padding: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        #coat-catalog .catalog {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto;
+            gap: 20px;
+
+        }
+
+        #coat-catalog .co1 {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+
+        }
+
+        #coat-catalog .co1:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+        }
+
+        #wd-catalog {
+            text-align: center;
+            padding: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        #wd-catalog .catalog2 {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto;
+            gap: 20px;
+        }
+
+        #wd-catalog .wd {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        #wd-catalog .wd:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+        }
+
+        #ks-catalog {
+            text-align: center;
+            padding: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        #ks-catalog .catalog3 {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto;
+            gap: 20px;
+        }
+
+        #ks-catalog .ks {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        #ks-catalog .ks:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+        }
+
+        footer {
+            width: 100%;
+            height: 160px;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            border-top: 1px solid #444;
+            padding-top: 60px;
+            background-color: #cbc8c8;
+        }
+
+        span {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media screen and (max-width: 768px) {
+            .i1 {
+                display: none;
+            }
+
+            .i2 {
+                display: none;
+            }
+
+            .catalog2,
+            .catalog3,
+            .catalog {
+                display: grid;
+                grid-template-columns: auto !important;
+            }
+
+            .meore>img {
+                height: 220px !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="head">
+        <div class="header-bar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <div class="logo">
+                <img src="img/logoblk.png" alt="logo">
+            </div>
+
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+        </nav>
+        <br>
+        <br>
+    </div>
+
+    <div class="meore">
+        <img src="img/WINTER COLLECTION (1).png" width="100%" height="650px">>
+    </div>
+    <section id="coat-catalog">
+        <h2>COATS</h2>
+        <br>
+        <a href="co1.html">
+            <div class="catalog">
+                <div class="co1">
+                    <img src="img/co1.jpg" width="200px" height="260px">
+                    <h3>Pure White Fur</h3>
+                    <p class="price">₾600</p>
+                </div>
+        </a>
+        <a href="co2.html">
+            <div class="co1">
+                <img src="img/co2.jpg" width="200px" height="260px">
+                <h3>Midnight Luxe Fur</h3>
+                <p class="price">₾800</p>
+            </div>
+        </a>
+        <a href="co3.html">
+            <div class="co1">
+                <img src="img/co3.png" width="200px" height="260px">
+                <h3>Chestnut Luxe Fur</h3>
+                <p class="price">₾900</p>
+            </div>
+        </a>
+        <a href="co4.html">
+            <div class="co1">
+                <img src="img/co4.jpg" width="200px" height="260px">
+                <h3>Short Noir Fur</h3>
+                <p class="price">₾750</p>
+            </div>
+        </a>
+        <a href="co5.html">
+            <div class="co1">
+                <img src="img/co5.jpg" width="200px" height="260px">
+                <h3>Black–Brown Luxe Fur</h3>
+                <p class="price">₾1200</p>
+            </div>
+        </a>
+        <a href="co6.html">
+            <div class="co1">
+                <img src="img/co6.jpg" width="200px" height="260px">
+                <h3>Snow Pearl Fur</h3>
+                <p class="price">₾1000</p>
+            </div>
+        </a>
+        <a href="co7.html">
+            <div class="co1">
+                <img src="img/co7.jpg" width="200px" height="260px">
+                <h3>Classic Brown Coat</h3>
+                <p class="price">₾1900</p>
+            </div>
+        </a>
+        <a href="co8.html">
+            <div class="co1">
+                <img src="img/co8.jpg" width="200px" height="260px">
+                <h3>White Luxe Coat</h3>
+                <p class="price">₾2000</p>
+            </div>
+        </a>
+        </div>
+    </section>
+    <section id="wd-catalog">
+        <h2>Winter Dress Collection</h2>
+        <br>
+        <div class="catalog2">
+            <a href="wd1.html">
+                <div class="wd">
+                    <img src="img/wd1.jpg" width="200px" height="260px">
+                    <h3>Cozy Fur Trim Dress</h3>
+                    <p class="price">₾400</p>
+                </div>
+            </a>
+            <a href="wd2.html">
+                <div class="wd">
+                    <img src="img/wd2.jpg" width="200px" height="260px">
+                    <h3>Soft Fur Touch Dress</h3>
+                    <p class="price">₾890</p>
+                </div>
+            </a>
+            <a href="wd3.html">
+                <div class="wd">
+                    <img src="img/wd3.jpg" width="200px" height="260px">
+                    <h3>Fur Detail Dress</h3>
+                    <p class="price">₾900</p>
+                </div>
+            </a>
+            <a href="wd5.html">
+                <div class="wd">
+                    <img src="img/wd5.jpg" width="200px" height="260px">
+                    <h3>Black Elegance Dress</h3>
+                    <p class="price">₾1400</p>
+                </div>
+            </a>
+            <a href="wd6.html">
+                <div class="wd">
+                    <img src="img/wd6.jpg" width="200px" height="260px">
+                    <h3>Frosted Noir Dress</h3>
+                    <p class="price">₾1700</p>
+                </div>
+            </a>
+            <a href="wd7.html">
+                <div class="wd">
+                    <img src="img/wd7.png" width="200px" height="260px">
+                    <h3>Timeless Black Classic</h3>
+                    <p class="price">₾600</p>
+                </div>
+            </a>
+            <a href="wd8.html">
+                <div class="wd">
+                    <img src="img/wd8.jpg" width="200px" height="260px">
+                    <h3>Classic Grey Style</h3>
+                    <p class="price">₾1500</p>
+                </div>
+            </a>
+            <a href="wd9.html">
+                <div class="wd">
+                    <img src="img/wd9.jpg" width="200px" height="260px">
+                    <h3>Velvet & Fur Elegance</h3>
+                    <p class="price">₾2300</p>
+                </div>
+            </a>
+        </div>
+    </section>
+    <section id="ks-catalog">
+        <h2>Warm Neutrals Knit Set</h2>
+        <br>
+        <a href="s1.html">
+            <div class="catalog3">
+                <div class="ks">
+                    <img src="img/s1.jpg" width="200px" height="260px">
+                    <h3>White Knitted Top</h3>
+                    <p class="price">₾200</p>
+                </div>
+        </a>
+        <a href="s2.html">
+            <div class="ks">
+                <img src="img/s2.jpg" width="200px" height="260px">
+                <h3>Soft Ribbed Black Top</h3>
+                <p class="price">₾350</p>
+            </div>
+        </a>
+        <a href="s3.html">
+            <div class="ks">
+                <img src="img/s3.jpg" width="200px" height="260px">
+                <h3>Cream Soft Knit</h3>
+                <p class="price">₾400</p>
+            </div>
+        </a>
+        <a href="s4.html">
+            <div class="ks">
+                <img src="img/s4.jpg" width="200px" height="260px">
+                <h3>Classic White Knitwear</h3>
+                <p class="price">₾480</p>
+            </div>
+        </a>
+        <a href="s5.html">
+            <div class="ks">
+                <img src="img/s5.jpg" width="200px" height="260px">
+                <h3>White Knit with Black Detailss</h3>
+                <p class="price">₾600</p>
+            </div>
+        </a>
+        <a href="s6.html">
+            <div class="ks">
+                <img src="img/s6.jpg" width="200px" height="260px">
+                <h3>Soft White Knit</h3>
+                <p class="price">₾670</p>
+            </div>
+        </a>
+        <a href="s7.html">
+            <div class="ks">
+                <img src="img/s7.jpg" width="200px" height="260px">
+                <h3>Classic White</h3>
+                <p class="price">₾300</p>
+            </div>
+        </a>
+        <a href="s8.html">
+            <div class="ks">
+                <img src="img/s8.jpg" width="200px" height="260px">
+                <h3>red Knitted Top</h3>
+                <p class="price">₾400</p>
+            </div>
+        </a>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="text"><span>© 2025 THE VELVORA — All Rights Reserved</span></div>
+        <br><br>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-regular fa-envelope"></i>
+    </footer>
+</body>
+
+</html>

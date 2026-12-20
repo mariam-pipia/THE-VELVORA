@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELVORA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="website icon" sizes="170x170" type="png" href="img/v.png">
+    <style>
+        * {
+            box-sizing: border-box;
+
+        }
+
+        body {
+            padding: 0px;
+            margin: 0px;
+        }
+
+        .header-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 30px;
+        }
+
+        .logo {
+            display: flex;
+            justify-content: center;
+            flex: 1;
+        }
+
+        .logo img {
+            width: 180px;
+            height: auto;
+        }
+
+        .header-bar i {
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+
+        a {
+            text-decoration: none;
+            color: black;
+            font-size: 19px;
+            margin: 7px;
+
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            margin-top: -45px;
+        }
+
+        .meore {
+            margin: 0;
+            padding: 0%;
+        }
+
+        #g-catalog {
+            text-align: center;
+            padding: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        #g-catalog .catalog {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto auto;
+            gap: 20px;
+        }
+
+        #g-catalog .g {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        #g-catalog .g:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+        }
+
+        #s-catalog {
+            text-align: center;
+            padding: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        #s-catalog .catalog2 {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto auto;
+            gap: 20px;
+        }
+
+        #s-catalog .s {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        #s-catalog .s:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+        }
+
+        footer {
+            width: 100%;
+            height: 160px;
+            color: white;
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            border-top: 1px solid #444;
+            padding-top: 60px;
+            background-color: #50392D;
+        }
+
+        span {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media screen and (max-width: 768px) {
+            .i1 {
+                display: none;
+            }
+
+            .i2 {
+                display: none;
+            }
+
+            .catalog2,
+            .catalog3,
+            .catalog {
+                display: grid;
+                grid-template-columns: auto !important;
+            }
+
+            .meore>img {
+                height: 220px !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="head">
+        <div class="header-bar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <div class="logo">
+                <img src="img/logoblk.png" alt="logo">
+            </div>
+
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+        </nav>
+        <br>
+        <br>
+    </div>
+
+    <div class="meore">
+        <img src="img/vlogo.png" width="100%" height="600px">
+    </div>
+    <section id="g-catalog">
+        <h2>Velvora Gold</h2>
+        <br>
+        <div class="catalog">
+            <a href="saati1.html">
+                <div class="g">
+                    <img src="img/saati1.jpg" width="200px" height="260px">
+                    <h3> The Golden Hour</h3>
+                    <p class="price">₾4200</p>
+                </div>
+            </a>
+            <a href="saati2.html">
+                <div class="g">
+                    <img src="img/saati2.jpg" width="200px" height="260px">
+                    <h3>Time of Gold</h3>
+                    <p class="price">₾1140</p>
+                </div>
+            </a>
+            <a href="saati3.html">
+                <div class="g">
+                    <img src="img/saati3.jpg" width="200px" height="260px">
+                    <h3>Golden Horizon</h3>
+                    <p class="price">₾8900</p>
+                </div>
+            </a>
+            <a href="saati4.html">
+                <div class="g">
+                    <img src="img/saati4.jpg" width="200px" height="260px">
+                    <h3>Royal Gold Hours</h3>
+                    <p class="price">₾10000</p>
+                </div>
+            </a>
+            <a href="gn1.html">
+                <div class="g">
+                    <img src="img/gn1.jpg" width="200px" height="260px">
+                    <h3>Golden Whisper</h3>
+                    <p class="price">₾1160</p>
+                </div>
+            </a>
+            <a href="gn2.html">
+                <div class="g">
+                    <img src="img/gn2.jpg" width="200px" height="260px">
+                    <h3>Golden Breeze</h3>
+                    <p class="price">₾9900</p>
+                </div>
+            </a>
+            <a href="gn3.html">
+                <div class="g">
+                    <img src="img/gn3.jpg" width="200px" height="260px">
+                    <h3>Timeless Gold</h3>
+                    <p class="price">₾8700</p>
+                </div>
+            </a>
+            <a href="gn4.html">
+                <div class="g">
+                    <img src="img/gn4.jpg" width="200px" height="260px">
+                    <h3>Bold Gold Necklace</h3>
+                    <p class="price">₾6900</p>
+                </div>
+            </a>
+            <a href="ge1.html">
+                <div class="g">
+                    <img src="img/ge1.jpg" width="200px" height="260px">
+                    <h3>Golden Blossom</h3>
+                    <p class="price">₾1200</p>
+                </div>
+            </a>
+            <a href="ge2.html">
+                <div class="g">
+                    <img src="img/ge2.jpg" width="200px" height="260px">
+                    <h3>Golden Breeze</h3>
+                    <p class="price">₾1500</p>
+                </div>
+            </a>
+            <a href="ge3.html">
+                <div class="g">
+                    <img src="img/ge3.jpg" width="200px" height="260px">
+                    <h3>Royal Gold Hoops</h3>
+                    <p class="price">₾1800</p>
+                </div>
+            </a>
+            <a href="ge4.html">
+                <div class="g">
+                    <img src="img/ge4.jpg" width="200px" height="260px">
+                    <h3>Pure Radiance</h3>
+                    <p class="price">₾1200</p>
+                </div>
+            </a>
+        </div>
+    </section>
+    <section id="s-catalog">
+        <h2>Velvora Silver</h2>
+        <br>
+        <a href="saati5.html">
+            <div class="catalog2">
+                <div class="s">
+                    <img src="img/saati5.jpg" width="200px" height="260px">
+                    <h3> Frost Time</h3>
+                    <p class="price">₾1900</p>
+                </div>
+        </a>
+        <a href="saati6.html">
+            <div class="s">
+                <img src="img/saati6.jpg" width="200px" height="260px">
+                <h3>IceHour</h3>
+                <p class="price">₾18500</p>
+            </div>
+        </a>
+        <a href="saati7.html">
+            <div class="s">
+                <img src="img/saati7.jpg" width="200px" height="260px">
+                <h3>Silver Gleam Watch</h3>
+                <p class="price">₾2000</p>
+            </div>
+        </a>
+        <a href="saati8.html">
+            <div class="s">
+                <img src="img/saati8.jpg" width="200px" height="260px">
+                <h3>Diamond Mist Watch</h3>
+                <p class="price">₾15000</p>
+            </div>
+        </a>
+        <a href="sn1.html">
+            <div class="s">
+                <img src="img/sn1.jpg" width="200px" height="260px">
+                <h3>Diamond Stream</h3>
+                <p class="price">₾16000</p>
+            </div>
+        </a>
+        <a href="sn2.html">
+            <div class="s">
+                <img src="img/sn2.jpg" width="200px" height="260px">
+                <h3>Crystal Flow</h3>
+                <p class="price">₾20000</p>
+            </div>
+        </a>
+        <a href="sn3.html">
+            <div class="s">
+                <img src="img/sn3.jpg" width="200px" height="260px">
+                <h3>Silver Stardrop</h3>
+                <p class="price">₾19000</p>
+            </div>
+        </a>
+        <a href="sn4.html">
+            <div class="s">
+                <img src="img/sn4.jpg" width="200px" height="260px">
+                <h3>Lunar Shine Necklace</h3>
+                <p class="price">₾14000</p>
+            </div>
+        </a>
+        <a href="se1.html">
+            <div class="s">
+                <img src="img/se1.jpg" width="200px" height="260px">
+                <h3>Frosted Glow</h3>
+                <p class="price">₾1800</p>
+            </div>
+        </a>
+        <a href="se2.html">
+            <div class="s">
+                <img src="img/se2.jpg" width="200px" height="260px">
+                <h3>Crystal Ribbon Drops</h3>
+                <p class="price">₾3000</p>
+            </div>
+        </a>
+        <a href="s3.html">
+            <div class="s">
+                <img src="img/se3.jpg" width="200px" height="260px">
+                <h3>Crystal tied Bow</h3>
+                <p class="price">₾3300</p>
+            </div>
+        </a>
+        <a href="se4.html"></a>
+        </div>
+    </section>
+    <footer>
+        <span>© 2025 THE VELVORA — All Rights Reserved</span>
+        <br><br>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-regular fa-envelope"></i>
+
+    </footer>
+</body>
+
+</html>

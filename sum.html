@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELVORA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="website icon" sizes="170x170" type="png" href="img/v.png">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            padding: 0px;
+            margin: 0px;
+        }
+
+        .header-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 30px;
+        }
+
+        .logo {
+            display: flex;
+            justify-content: center;
+            flex: 1;
+        }
+
+        .logo img {
+            width: 180px;
+            height: auto;
+        }
+
+        .header-bar i {
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+            font-size: 19px;
+            margin: 7px;
+
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            margin-top: -45px;
+        }
+
+        .meore {
+            margin: 0;
+            padding: 0%;
+        }
+
+        #ss-catalog {
+            text-align: center;
+            padding: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        #ss-catalog .catalog {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto;
+            gap: 20px;
+        }
+
+        #ss-catalog .ss {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        #ss-catalog .ss:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+        }
+
+        #sd-catalog {
+            text-align: center;
+            padding: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        #sd-catalog .catalog2 {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto;
+            gap: 20px;
+        }
+
+        #sd-catalog .sd {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        #sd-catalog .sd:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+        }
+
+        #t-catalog {
+            text-align: center;
+            padding: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        #t-catalog .catalog3 {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto;
+            gap: 20px;
+        }
+
+        #t-catalog .ts {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        #t-catalog .ts:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+        }
+
+        footer {
+            width: 100%;
+            height: 160px;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            border-top: 1px solid #444;
+            padding-top: 60px;
+            background-color: #cbc8c8;
+        }
+
+        span {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media screen and (max-width: 768px) {
+            .i2 {
+                display: none;
+            }
+
+            .catalog2,
+            .catalog3,
+            .catalog {
+                display: grid;
+                grid-template-columns: auto !important;
+            }
+
+            .meore>img {
+                height: 220px !important;
+            }
+
+            .i1 {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="head">
+        <div class="header-bar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <div class="logo">
+                <img src="img/logoblk.png" alt="logo">
+            </div>
+
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+        </nav>
+        <br>
+        <br>
+    </div>
+
+    <div class="meore">
+        <img src="img/Modeling Portfolio Website in Black  White Dark Experimental Style.png" width="100%"
+            height="650px">
+    </div>
+    <section id="ss-catalog">
+        <h2>Chic 2-Piece Swim Set</h2>
+        <br>
+        <div class="catalog">
+            <a href="b1.html">
+                <div class="ss">
+                    <img src="img/b1.jpg" width="200px" height="260px">
+                    <h3> Black 2-Set Swimsuit</h3>
+                    <p class="price">₾120</p>
+                </div>
+            </a>
+            <a href="b2.html">
+                <div class="ss">
+                    <img src="img/b2.jpg" width="200px" height="260px">
+                    <h3>White 2-Set Swimsuit</h3>
+                    <p class="price">₾180</p>
+                </div>
+            </a>
+            <a href="b3.html">
+                <div class="ss">
+                    <img src="img/b3.png" width="200px" height="260px">
+                    <h3>Yellow 2-Set Swimsuit</h3>
+                    <p class="price">₾200</p>
+                </div>
+            </a>
+            <a href="b4.html">
+                <div class="ss">
+                    <img src="img/b4.jpg" width="200px" height="260px">
+                    <h3>Beige 2-Set Swimsuit</h3>
+                    <p class="price">₾150</p>
+                </div>
+            </a>
+            <a href="b5.html">
+                <div class="ss">
+                    <img src="img/b5.jpg" width="200px" height="260px">
+                    <h3>Brown 2-Set Swimsuit</h3>
+                    <p class="price">₾120</p>
+                </div>
+            </a>
+            <a href="b6.html">
+                <div class="ss">
+                    <img src="img/b6.jpg" width="200px" height="260px">
+                    <h3>Blue 2-Set Swimsuit</h3>
+                    <p class="price">₾100</p>
+                </div>
+            </a>
+            <a href="b7.html">
+                <div class="ss">
+                    <img src="img/b7.jpg" width="200px" height="260px">
+                    <h3>Black & White 2-Set Swimsuit</h3>
+                    <p class="price">₾190</p>
+                </div>
+            </a>
+            <a href="b8.html">
+                <div class="ss">
+                    <img src="img/b8.jpg" width="200px" height="260px">
+                    <h3>Pure White Swim Set</h3>
+                    <p class="price">₾200</p>
+                </div>
+            </a>
+        </div>
+    </section>
+    <section id="sd-catalog">
+        <h2>Summer Dresses</h2>
+        <br>
+        <div class="catalog2">
+            <a href="d1.html">
+                <div class="sd">
+                    <img src="img/d1.jpg" width="200px" height="250px">
+                    <h3>Ocean Mist Duo Dress</h3>
+                    <p class="price">₾200</p>
+                </div>
+            </a>
+            <a href="d2.html">
+                <div class="sd">
+                    <img src="img/d2.jpg" width="200px" height="250px">
+                    <h3>Skyline Blue Dress</h3>
+                    <p class="price">₾590</p>
+                </div>
+            </a>
+            <a href="d3.html">
+                <div class="sd">
+                    <img src="img/d3.jpg" width="200px" height="250px">
+                    <h3>Pink Pearl Duo Dress</h3>
+                    <p class="price">₾400</p>
+                </div>
+            </a>
+            <a href="d4.html">
+                <div class="sd">
+                    <img src="img/d4.jpg" width="200px" height="240px">
+                    <h3>Snowlight White Dress</h3>
+                    <p class="price">₾200</p>
+                </div>
+            </a>
+            <a href="d5.html">
+                <div class="sd">
+                    <img src="img/d5.jpg" width="200px" height="250px">
+                    <h3>Rose Ribbon Dress</h3>
+                    <p class="price">₾700</p>
+                </div>
+            </a>
+            <a href="d6.html">
+                <div class="sd">
+                    <img src="img/d6.jpg" width="200px" height="250px">
+                    <h3>Mint Whisper Dress</h3>
+                    <p class="price">₾600</p>
+                </div>
+            </a>
+            <a href="d7.html">
+                <div class="sd">
+                    <img src="img/d7.jpg" width="200px" height="250px">
+                    <h3>Pink Bow Charm Dress</h3>
+                    <p class="price">₾590</p>
+                </div>
+            </a>
+            <a href="d8.html">
+                <div class="sd">
+                    <img src="img/d8.png" width="200px" height="250px">
+                    <h3>Rosette Bow Dress</h3>
+                    <p class="price">₾230</p>
+                </div>
+            </a>
+        </div>
+    </section>
+    <section id="t-catalog">
+        <h2>Warm Neutrals Knit Set</h2>
+        <br>
+        <div class="catalog3">
+            <a href="t1.html">
+                <div class="ts">
+                    <img src="img/t1.jpg" width="200px" height="250px">
+                    <h3>Golden Glow Silk Top</h3>
+                    <p class="price">₾100</p>
+                </div>
+            </a>
+            <a href="t2.html">
+                <div class="ts">
+                    <img src="img/t2.jpg" width="200px" height="250px">
+                    <h3>Azure Silk Top</h3>
+                    <p class="price">₾140</p>
+                </div>
+            </a>
+            <a href="t3.html">
+                <div class="ts">
+                    <img src="img/t3.jpg" width="200px" height="250px">
+                    <h3>Blush Silk Top</h3>
+                    <p class="price">₾140</p>
+                </div>
+            </a>
+            <a href="t4.html">
+                <div class="ts">
+                    <img src="img/t4.jpg" width="200px" height="250px">
+                    <h3>Crimson Heart Cut-Out Top</h3>
+                    <p class="price">₾180</p>
+                </div>
+            </a>
+            <a href="t5.html">
+                <div class="ts">
+                    <img src="img/t5.jpg" width="200px" height="250px">
+                    <h3>Golden Disco Shine Top</h3>
+                    <p class="price">₾190</p>
+                </div>
+            </a>
+            <a href="t6.html">
+                <div class="ts">
+                    <img src="img/t6.jpg" width="200px" height="250px">
+                    <h3>Midnight Serpent Corset</h3>
+                    <p class="price">₾470</p>
+                </div>
+            </a>
+            <a href="t7.html">
+                <div class="ts">
+                    <img src="img/t7.jpg" width="200px" height="250px">
+                    <h3>Soft Sky Blue Top</h3>
+                    <p class="price">₾130</p>
+                </div>
+            </a>
+            <a href="t8.html">
+                <div class="ts">
+                    <img src="img/t8.jpg" width="200px" height="250px">
+                    <h3>Icy Lavender Glow Top</h3>
+                    <p class="price">₾200</p>
+                </div>
+            </a>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="text"><span>© 2025 THE VELVORA — All Rights Reserved</span></div>
+        <br><br>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-regular fa-envelope"></i>
+    </footer>
+
+</body>
+
+</html>

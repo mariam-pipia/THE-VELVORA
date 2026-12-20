@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELVORA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="website icon" sizes="170x170" type="png" href="img/v.png">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            padding: 0px;
+            margin: 0px;
+        }
+
+        .header-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 30px;
+        }
+
+        .logo {
+            display: flex;
+            justify-content: center;
+            flex: 1;
+        }
+
+        .logo img {
+            width: 180px;
+            height: auto;
+        }
+
+        .header-bar i {
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+            font-size: 19px;
+            margin: 7px;
+
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+        }
+
+        .meore {
+            margin: 0;
+            padding: 0%;
+        }
+
+        #w-catalog {
+            text-align: center;
+            padding: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        #w-catalog .catalog {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto auto;
+            gap: 20px;
+        }
+
+        #w-catalog .w {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        #w-catalog .w:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+        }
+
+        #s-catalog {
+            text-align: center;
+            padding: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        #s-catalog .catalog2 {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            grid-template-rows: auto auto auto;
+            gap: 20px;
+        }
+
+        #s-catalog .s {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        #s-catalog .s:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+        }
+
+        footer {
+            width: 100%;
+            height: 160px;
+            color: white;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            border-top: 1px solid #444;
+            padding-top: 60px;
+            padding-bottom: 5px;
+            background-color: #1E120A;
+        }
+
+        span {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media screen and (max-width: 768px) {
+            .i1 {
+                display: none;
+            }
+
+            .i2 {
+                display: none;
+            }
+
+            .catalog2,
+            .catalog3,
+            .catalog {
+                display: grid;
+                grid-template-columns: auto !important;
+            }
+
+            .meore>img {
+                height: 220px !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="head">
+        <div class="header-bar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <div class="logo">
+                <img src="img/logoblk.png" alt="logo">
+            </div>
+
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+        </nav>
+        <br>
+        <br>
+    </div>
+
+    <div class="meore">
+        <img src="img/velvora.png" width="100%" height="600px">
+    </div>
+    <section id="w-catalog">
+        <h2>SnowLine</h2>
+        <br>
+        <div class="catalog">
+            <a href="z1.html">
+                <div class="w">
+                    <img src="img/w1.jpg" width="200px" height="260px">
+                    <h3> Black Pearl Elegance Gloves</h3>
+                    <p class="price">₾120</p>
+                </div>
+            </a>
+            <a href="z2.html">
+                <div class="w">
+                    <img src="img/w2.jpg" width="200px" height="260px">
+                    <h3>Velvet Puff Glovest</h3>
+                    <p class="price">₾140</p>
+                </div>
+            </a>
+            <a href="z3.html">
+                <div class="w">
+                    <img src="img/w3.jpg" width="200px" height="260px">
+                    <h3>Royal Leather Fur Gloves</h3>
+                    <p class="price">₾200</p>
+                </div>
+            </a>
+            <a href="z4.html">
+                <div class="w">
+                    <img src="img/w4.jpg" width="200px" height="260px">
+                    <h3>Beige Fur-Trim Cozy Gloves</h3>
+                    <p class="price">₾150</p>
+                </div>
+            </a>
+            <a href="z5.html">
+                <div class="w">
+                    <img src="img/w5.jpg" width="200px" height="260px">
+                    <h3>Arctic White Fur Hat</h3>
+                    <p class="price">₾160</p>
+                </div>
+            </a>
+            <a href="z6.html">
+                <div class="w">
+                    <img src="img/w6.jpg" width="200px" height="260px">
+                    <h3>Black Velvet Fur Hat</h3>
+                    <p class="price">₾160</p>
+                </div>
+            </a>
+            <a href="z7.html">
+                <div class="w">
+                    <img src="img/w8.jpg" width="200px" height="260px">
+                    <h3>Shadow Mix Fur Hat</h3>
+                    <p class="price">₾190</p>
+                </div>
+            </a>
+            <a href="z8.html">
+                <div class="w">
+                    <img src="img/w9.jpg" width="200px" height="260px">
+                    <h3>Pure White Luxe Hat</h3>
+                    <p class="price">₾600</p>
+                </div>
+            </a>
+            <a href="z9.html">
+                <div class="w">
+                    <img src="img/w10.jpg" width="200px" height="260px">
+                    <h3>Deep Ocean Plush Scarf</h3>
+                    <p class="price">₾700</p>
+                </div>
+            </a>
+            <a href="z10.html">
+                <div class="w">
+                    <img src="img/w11.jpg" width="200px" height="260px">
+                    <h3>Cocoa Luxe Fur Scarf</h3>
+                    <p class="price">₾500</p>
+                </div>
+            </a>
+            <a href="z11.html">
+                <div class="w">
+                    <img src="img/w12.jpg" width="200px" height="260px">
+                    <h3>Sand Beige Fur Scarft</h3>
+                    <p class="price">₾800</p>
+                </div>
+            </a>
+            <a href="z12.html">
+                <div class="w">
+                    <img src="img/w13.jpg" width="200px" height="260px">
+                    <h3>Diamond White Luxe Scarf</h3>
+                    <p class="price">₾1200</p>
+                </div>
+            </a>
+        </div>
+    </section>
+    <section id="s-catalog">
+        <h2>Sunny Season Accessories</h2>
+        <br>
+        <div class="catalog2">
+            <a href="g1.html">
+                <div class="s">
+                    <img src="img/g1.jpg" width="200px" height="260px">
+                    <h3> Amber Shade</h3>
+                    <p class="price">₾120</p>
+                </div>
+            </a>
+            <a href="g2.html">
+                <div class="s">
+                    <img src="img/g2.jpg" width="200px" height="260px">
+                    <h3>Beach Breezet</h3>
+                    <p class="price">₾180</p>
+                </div>
+            </a>
+            <a href="g3.html">
+                <div class="s">
+                    <img src="img/g3.jpg" width="200px" height="260px">
+                    <h3>Mirror Glow</h3>
+                    <p class="price">₾200</p>
+                </div>
+            </a>
+            <a href="g4.html">
+                <div class="s">
+                    <img src="img/g4.jpg" width="200px" height="260px">
+                    <h3>Midnight Vision</h3>
+                    <p class="price">₾150</p>
+                </div>
+            </a>
+            <a href="h1.html">
+                <div class="s">
+                    <img src="img/h1.jpg" width="200px" height="260px">
+                    <h3>Golden Breeze Hat</h3>
+                    <p class="price">₾160</p>
+                </div>
+            </a>
+            <a href="h2.html">
+                <div class="s">
+                    <img src="img/h2.jpg" width="200px" height="260px">
+                    <h3>Tropical Wave Hat</h3>
+                    <p class="price">₾160</p>
+                </div>
+            </a>
+            <a href="h3.html">
+                <div class="s">
+                    <img src="img/h3.jpg" width="200px" height="260px">
+                    <h3>Vanilla Sun</h3>
+                    <p class="price">₾190</p>
+                </div>
+            </a>
+            <a href="h4.html">
+                <div class="s">
+                    <img src="img/h4.jpg" width="200px" height="260px">
+                    <h3>Beach Dream Hat</h3>
+                    <p class="price">₾400</p>
+                </div>
+            </a>
+            <a href="k1.html">
+                <div class="s">
+                    <img src="img/k1.jpg" width="200px" height="260px">
+                    <h3>Blossom Touch Scarf</h3>
+                    <p class="price">₾200</p>
+                </div>
+            </a>
+            <a href="k2.html">
+                <div class="s">
+                    <img src="img/k2.jpg" width="200px" height="260px">
+                    <h3>Rosy Breeze Scarf</h3>
+                    <p class="price">₾300</p>
+                </div>
+            </a>
+            <a href="k3.html">
+                <div class="s">
+                    <img src="img/k3.jpg" width="200px" height="260px">
+                    <h3>Hot Sun Scarf</h3>
+                    <p class="price">₾330</p>
+                </div>
+            </a>
+            <a href="k4.html">
+                <div class="s">
+                    <img src="img/k4.jpg" width="200px" height="260px">
+                    <h3>Sunset Mix Scarf</h3>
+                    <p class="price">₾160</p>
+                </div>
+            </a>
+        </div>
+    </section>
+    <footer>
+        <div class="text"><span>© 2025 THE VELVORA — All Rights Reserved</span></div>
+        <br><br>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-regular fa-envelope"></i>
+    </footer>
+</body>
+
+</html>
